@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grub Food - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ff5722">
+
+</head>
+<body>
+  <header>
+    <h1>Grub Food</h1>
+    <p>Delicious Nigerian dishes delivered fresh to your doorstep</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Welcome to Grub Food</h2>
+    <p>Experience the taste of Nigeria with our freshly prepared meals.</p>
+    <a href="menu.html" class="btn">Explore Menu</a>
+  </section>
+
+  <!-- Featured Meals -->
+  <section class="featured">
+    <h2>Featured Meals</h2>
+    <div class="meals">
+      <div class="meal">
+        <img src="Jollof Rice.jpg" alt="Jollof Rice">
+        <h3>Jollof Rice</h3>
+        <p class="price">₦1500</p>
+      
+      </div>
+      <div class="meal">
+        <img src="fried rice.jpg" alt="Fried Rice & Chicken">
+        <h3>Fried Rice & Chicken</h3>
+        <p class="price">₦1800</p>
+      
+      </div>
+      <div class="meal">
+        <img src="fish.jpg" alt="Grilled Fish">
+        <h3>Grilled Fish</h3>
+        <p class="price">₦2500</p>
+       
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Grub Food. All Rights Reserved.</p>
+  </footer>
+
+<script>
+  function addToCart(name, price, image) {
+    let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let item = cart.find(i => i.name === name);
+    if(item) {
+      item.qty++;
+    } else {
+      cart.push({name, price, image, qty:1});
+    }
+    localStorage.setItem("cart", JSON.stringify(cart));
+    alert(name + " added to cart!");
+  }
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js")
+    .then(() => console.log("✅ Service Worker registered"))
+    .catch(err => console.error("❌ Service Worker failed:", err));
+}
+
+
+</script>
+
+</body>
+</html>

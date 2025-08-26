@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grub Food - Menu</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ff5722">
+
+</head>
+<body>
+  <header>
+    <h1>Our Menu</h1>
+    <p>Choose from our delicious selection</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="cart.html">Cart</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="featured">
+    <h2>Available Meals</h2>
+    <div class="meals">
+      <!-- First 16 cards (same as before) -->
+      <div class="meal">
+        <img src="jollof.jpg" alt="Jollof Rice">
+        <h3>Jollof Rice</h3>
+        <p class="price">₦1500</p>
+        <button class="btn" onclick="addToCart('Jollof Rice',1500,'jollof.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="fried-rice.jpg" alt="Fried Rice & Chicken">
+        <h3>Fried Rice & Chicken</h3>
+        <p class="price">₦1800</p>
+        <button class="btn" onclick="addToCart('Fried Rice & Chicken',1800,'fried-rice.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="fish.jpg" alt="Grilled Fish">
+        <h3>Grilled Fish</h3>
+        <p class="price">₦2500</p>
+        <button class="btn" onclick="addToCart('Grilled Fish',2500,'fish.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="fura.jpg" alt="Fura Da Nono">
+        <h3>Fura Da Nono</h3>
+        <p class="price">₦1200</p>
+        <button class="btn" onclick="addToCart('Fura Da Nono',1200,'fura.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="egusi.jpg" alt="Egusi Soup">
+        <h3>Egusi Soup</h3>
+        <p class="price">₦2000</p>
+        <button class="btn" onclick="addToCart('Egusi Soup',2000,'egusi.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="okro.jpg" alt="Okro Soup">
+        <h3>Okro Soup</h3>
+        <p class="price">₦1800</p>
+        <button class="btn" onclick="addToCart('Okro Soup',1800,'okro.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="eba.jpg" alt="Eba & Soup">
+        <h3>Eba & Soup</h3>
+        <p class="price">₦1500</p>
+        <button class="btn" onclick="addToCart('Eba & Soup',1500,'eba.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="amala.jpg" alt="Amala & Gbegiri">
+        <h3>Amala & Gbegiri</h3>
+        <p class="price">₦1600</p>
+        <button class="btn" onclick="addToCart('Amala & Gbegiri',1600,'amala.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="tuwo.jpg" alt="Tuwo Shinkafa">
+        <h3>Tuwo Shinkafa</h3>
+        <p class="price">₦1700</p>
+        <button class="btn" onclick="addToCart('Tuwo Shinkafa',1700,'tuwo.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="beans.jpg" alt="Beans & Plantain">
+        <h3>Beans & Plantain</h3>
+        <p class="price">₦1400</p>
+        <button class="btn" onclick="addToCart('Beans & Plantain',1400,'beans.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="suya.jpg" alt="Suya">
+        <h3>Suya</h3>
+        <p class="price">₦2000</p>
+        <button class="btn" onclick="addToCart('Suya',2000,'suya.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="akara.jpg" alt="Akara & Pap">
+        <h3>Akara & Pap</h3>
+        <p class="price">₦1000</p>
+        <button class="btn" onclick="addToCart('Akara & Pap',1000,'akara.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="moi-moi.jpg" alt="Moi Moi">
+        <h3>Moi Moi</h3>
+        <p class="price">₦900</p>
+        <button class="btn" onclick="addToCart('Moi Moi',900,'moi-moi.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="peppersoup.jpg" alt="Pepper Soup">
+        <h3>Pepper Soup</h3>
+        <p class="price">₦2200</p>
+        <button class="btn" onclick="addToCart('Pepper Soup',2200,'peppersoup.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="yam.jpg" alt="Yam Porridge">
+        <h3>Yam Porridge</h3>
+        <p class="price">₦1500</p>
+        <button class="btn" onclick="addToCart('Yam Porridge',1500,'yam.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="chinchin.jpg" alt="Chin Chin">
+        <h3>Chin Chin</h3>
+        <p class="price">₦800</p>
+        <button class="btn" onclick="addToCart('Chin Chin',800,'chinchin.jpg')">Add to Cart</button>
+      </div>
+      
+      <!-- Extra 4 cards -->
+      <div class="meal">
+        <img src="ofada.jpg" alt="Ofada Rice & Sauce">
+        <h3>Ofada Rice & Sauce</h3>
+        <p class="price">₦2000</p>
+        <button class="btn" onclick="addToCart('Ofada Rice & Sauce',2000,'ofada.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src=" nkwobi.jpg" alt="Nkwobi">
+        <h3>Nkwobi</h3>
+        <p class="price">₦2500</p>
+        <button class="btn" onclick="addToCart('Nkwobi',2500,'nkwobi.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="isi-ewu.jpg" alt="Isi Ewu">
+        <h3>Isi Ewu</h3>
+        <p class="price">₦3000</p>
+        <button class="btn" onclick="addToCart('Isi Ewu',3000,'isi-ewu.jpg')">Add to Cart</button>
+      </div>
+      <div class="meal">
+        <img src="puff-puff.jpg" alt="Puff Puff">
+        <h3>Puff Puff</h3>
+        <p class="price">₦700</p>
+        <button class="btn" onclick="addToCart('Puff Puff',700,'puff-puff.jpg')">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Grub Food. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    function addToCart(name, price, image) {
+      let cart = JSON.parse(localStorage.getItem("cart")) || [];
+      let item = cart.find(i => i.name === name);
+      if(item) {
+        item.qty++;
+      } else {
+        cart.push({name, price, image, qty:1});
+      }
+      localStorage.setItem("cart", JSON.stringify(cart));
+      alert(name + " added to cart!");
+    }
+  </script>
+</body>
+</html>
